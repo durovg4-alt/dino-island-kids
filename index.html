@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Остров Динозавров 3D — Детская развивашка</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="styles.css?v=1" />
+</head>
+<body>
+  <div id="app" class="app-wrap">
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-emoji">🦖</span>
+        <span>Остров Динозавров</span>
+      </div>
+      <div class="hud-pills">
+        <div class="pill stars">⭐ <strong id="hud-stars">0</strong></div>
+        <div class="pill dinos">🥚 <strong id="hud-dinos">2/6</strong></div>
+        <button id="btn-voice" class="icon-btn" title="Озвучка">🔊</button>
+      </div>
+    </header>
+
+    <!-- LIVE 3D DINO STAGE -->
+    <section class="stage-card">
+      <div id="dino-3d" class="dino-3d-canvas"></div>
+      <div class="stage-overlay-top">
+        <span id="dino-badge" class="dino-name-pill">🦖 Тираннозавр</span>
+        <button id="btn-speak" class="speak-btn" title="Послушать факт">🗣️ Расскажи!</button>
+      </div>
+      <div class="stage-hint">👆 Покрути или погладь динозавра!</div>
+    </section>
+
+    <!-- NAVIGATION TABS (BIG KID-FRIENDLY BUTTONS) -->
+    <nav class="nav-tabs" id="nav-tabs">
+      <button class="nav-btn active" data-tab="park">🌴<span>Парк</span></button>
+      <button class="nav-btn" data-tab="dig">🦴<span>Раскопки</span></button>
+      <button class="nav-btn" data-tab="feed">🌿<span>Покорми</span></button>
+      <button class="nav-btn" data-tab="count">🥚<span>Счёт</span></button>
+      <button class="nav-btn" data-tab="riddle">❓<span>Загадки</span></button>
+    </nav>
+
+    <!-- DYNAMIC ACTIVITY PANEL -->
+    <main id="activity-panel" class="activity-panel"></main>
+  </div>
+
+  <script type="module" src="game.js?v=1"></script>
+</body>
+</html>
